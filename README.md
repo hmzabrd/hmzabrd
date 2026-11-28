@@ -2,7 +2,7 @@
 <h3 align="center">Software Engineering Student · C / C++ / Systems & Desktop</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=GLSID+Engineering+Student+%40+ENSET+Mohammedia;C+%7C+C%2B%2B+%7C+Python+%7C+JavaScript+%7C+React;Systems%2C+Desktop+%26+Embedded+Engineering;Building+cool+software+%26+exploring+tech+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1000&color=2F81F7&center=true&vCenter=true&width=640&lines=GLSID+Engineering+Student+%40+ENSET+Mohammedia;C+%7C+C%2B%2B+%7C+Python+%7C+JavaScript+%7C+React;Systems%2C+Desktop+%26+Embedded+Engineering;Building+cool+software+%26+exploring+tech+%F0%9F%9A%80" alt="Typing SVG" />
 </p>
 
 ---
