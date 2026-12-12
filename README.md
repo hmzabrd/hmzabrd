@@ -52,19 +52,6 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/GNU_Make- A42E2B?style=flat&logo=gnu&logoColor=white" />
+  <img src="https://img.shields.io/badge/GNU_Make-A42E2B?style=flat&logo=gnu&logoColor=white" />
   <img src="https://img.shields.io/badge/Gnuplot-2A6DB2?style=flat" />
-</p>
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hmzabrd&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hmzabrd&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=hmzabrd&style=flat&color=2F81F7" alt="Profile views" />
 </p>
